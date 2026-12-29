@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/The-Mango-Factory/.github/main/profile/assets/the-mango-factory-logo.png" alt="The Mango Factory logo" width="200" />
+  <img src="https://raw.githubusercontent.com/The-Mango-Factory/.github/main/profile/assets/the-mango-factory-banner.webp" alt="The Mango Factory — analog music hardware studio" width="100%" />
 </p>
 
 # THE MANGO FACTORY
