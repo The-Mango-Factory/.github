@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a workflow or functional improvement
+title: "[Feature]: "
+body:
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Current workflow or problem
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: input
+    id: platform
+    attributes:
+      label: Hardware/software context
